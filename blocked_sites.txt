@@ -1,0 +1,9 @@
+blockedsite.com
+ads
+doubleclick.net
+analytics
+youtube.com
+googlevideo.com
+ytimg.com
+linkedin.com
+licdn.com 
